@@ -521,13 +521,15 @@ footer{padding:28px 100px 28px 60px;border-top:1px solid var(--border);display:f
 .media-expand.sm span{display:none}
 @media(hover:none){.media-expand{opacity:1;transform:translate(-50%,-50%) scale(1)}.ai-browser .media-expand,.fr-browser .media-expand{top:auto;left:auto;right:10px;bottom:10px;transform:none;opacity:.92;padding:7px 11px;font-size:11px}.fr-loop .media-expand,.fr-phone .media-expand,.ai-phone .media-expand{display:none}.lp-live-badge{background:rgba(8,8,10,.84)}}
 /* ── AI ENGINEER SECTION ── */
-#ai{position:relative;background:#050b0b;padding:104px 160px;overflow:hidden;border-top:1px solid rgba(var(--ink-rgb),.05);border-bottom:1px solid rgba(var(--ink-rgb),.05)}
-#ai::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(111,245,207,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(111,245,207,.06) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 85% 75% at 72% 18%,#000 0%,transparent 78%);mask-image:radial-gradient(ellipse 85% 75% at 72% 18%,#000 0%,transparent 78%);pointer-events:none}
-#ai::after{content:'';position:absolute;width:760px;height:760px;right:-240px;top:-300px;border-radius:50%;background:radial-gradient(circle,rgba(111,245,207,.16) 0%,rgba(70,216,255,.06) 42%,transparent 70%);pointer-events:none}
+/* AI and Framer share the site paper and keep their identity in accent colour only */
+#ai,#framer{position:relative;background:#0a0a0a}
+#ai{padding:104px 160px;overflow:hidden}
 .ai-inner{position:relative;z-index:1;max-width:1600px;margin:0 auto}
 .ai-head{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:end;margin-bottom:48px}
-.ai-eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;font-weight:600;letter-spacing:2.4px;text-transform:uppercase;color:var(--ai);margin-bottom:18px;line-height:1}
-.ai-eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--ai);box-shadow:0 0 14px var(--ai);flex-shrink:0}
+.ai-eyebrow,.fr-eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:7px 14px;border:1px solid transparent;border-radius:100px;margin-bottom:20px;line-height:1}
+.ai-eyebrow{color:var(--ai);background:rgba(111,245,207,.07);border-color:rgba(111,245,207,.28)}
+.ai-eyebrow::before,.fr-eyebrow::before{content:'';width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.ai-eyebrow::before{background:var(--ai);box-shadow:0 0 10px var(--ai)}
 .ai-head .sec-title{margin-bottom:0}
 .ai-head .sec-title em{font-style:normal;color:var(--ai)}
 .ai-head .sec-desc{max-width:430px;justify-self:end;margin-bottom:6px;font-size:15.5px}
@@ -564,13 +566,11 @@ footer{padding:28px 100px 28px 60px;border-top:1px solid var(--border);display:f
 .ai-cap h4{font-family:'Satoshi',sans-serif;font-size:18px;font-weight:700;color:var(--text);margin-bottom:8px;letter-spacing:-.01em;line-height:1.25}
 .ai-cap p{font-size:13.5px;line-height:1.68;color:var(--muted);font-weight:300}
 /* ── FRAMER SECTION ── */
-#framer{position:relative;background:#08060c;padding:104px 160px 108px;overflow:hidden}
-#framer::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 45% at 12% 0%,rgba(255,95,162,.13) 0%,transparent 65%),radial-gradient(ellipse 55% 45% at 92% 12%,rgba(255,176,125,.11) 0%,transparent 65%);pointer-events:none}
-#framer::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(var(--ink-rgb),.07) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 0%,#000 0%,transparent 78%);mask-image:radial-gradient(ellipse 70% 55% at 50% 0%,#000 0%,transparent 78%);pointer-events:none}
+#framer{padding:104px 160px 108px;overflow:hidden}
 .fr-inner{position:relative;z-index:1;max-width:1600px;margin:0 auto}
 .fr-head{text-align:center;max-width:800px;margin:0 auto 40px}
-.fr-eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--fr-a);padding:7px 14px;border:1px solid rgba(255,176,125,.3);border-radius:100px;background:rgba(255,176,125,.07);margin-bottom:20px;line-height:1}
-.fr-eyebrow::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--fr-grad);flex-shrink:0}
+.fr-eyebrow{color:var(--fr-a);background:rgba(255,176,125,.07);border-color:rgba(255,176,125,.3)}
+.fr-eyebrow::before{background:var(--fr-grad)}
 .fr-head .sec-title{margin-bottom:0}
 .fr-head .sec-title em{font-style:normal;background:var(--fr-grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .fr-head .sec-desc{max-width:570px;margin:16px auto 0;font-size:15.5px}
@@ -1016,9 +1016,9 @@ html[data-theme="light"] .pbtn{background:var(--accent);border-color:var(--accen
 html[data-theme="light"] .pbtn:hover{background:#4a3cd1;border-color:#4a3cd1;box-shadow:0 16px 28px -12px rgba(91,76,219,.65)}
 
 /* ── AI engineering: mint paper + frosted feature ── */
-html[data-theme="light"] #ai{background:linear-gradient(180deg,#edf7f3 0%,#f5faf8 100%);border-top-color:rgba(23,21,29,.06);border-bottom-color:rgba(23,21,29,.06)}
-html[data-theme="light"] #ai::before{background-image:linear-gradient(rgba(11,138,113,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(11,138,113,.075) 1px,transparent 1px)}
-html[data-theme="light"] #ai::after{background:radial-gradient(circle,rgba(22,170,139,.16) 0%,rgba(30,160,205,.07) 42%,transparent 70%)}
+html[data-theme="light"] #ai,html[data-theme="light"] #framer{background:#f1eee7}
+html[data-theme="light"] .ai-eyebrow{background:rgba(11,138,113,.08);border-color:rgba(11,138,113,.28)}
+html[data-theme="light"] .ai-eyebrow::before{box-shadow:none}
 html[data-theme="light"] .ai-feature{background:linear-gradient(180deg,rgba(255,255,255,.82) 0%,rgba(253,252,249,.62) 100%);border-color:rgba(11,138,113,.18);box-shadow:0 30px 60px -40px rgba(11,90,75,.35),inset 0 1px 0 rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px) saturate(1.15);backdrop-filter:blur(16px) saturate(1.15)}
 html[data-theme="light"] .ai-badge{color:var(--ai);background:rgba(11,138,113,.09);border-color:rgba(11,138,113,.28)}
 html[data-theme="light"] .ai-link{background:#0c8a72;color:#fff;box-shadow:0 12px 24px -14px rgba(11,138,113,.55)}
@@ -1035,8 +1035,6 @@ html[data-theme="light"] .ai-cap:hover{border-color:rgba(11,138,113,.3)}
 html[data-theme="light"] .ai-chip{color:rgba(23,21,29,.72);background:rgba(23,21,29,.04);border-color:rgba(23,21,29,.1)}
 
 /* ── Framer: warm blush paper + light browser chrome, dark hardware ── */
-html[data-theme="light"] #framer{background:linear-gradient(180deg,#fdf5f1 0%,#fbf3ef 55%,#faf4ef 100%)}
-html[data-theme="light"] #framer::before{background:radial-gradient(ellipse 60% 45% at 12% 0%,rgba(226,86,132,.13) 0%,transparent 65%),radial-gradient(ellipse 55% 45% at 92% 12%,rgba(226,126,60,.12) 0%,transparent 65%)}
 html[data-theme="light"] .fr-eyebrow{color:var(--fr-a);border-color:rgba(178,74,18,.26);background:rgba(178,74,18,.07)}
 html[data-theme="light"] .fr-browser{background:#f9f6f2;border-color:rgba(23,21,29,.13);box-shadow:0 30px 56px -30px rgba(23,21,29,.34)}
 html[data-theme="light"] .fr-browser-bar{background:#f3eee8;border-bottom-color:rgba(23,21,29,.08)}
