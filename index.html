@@ -968,7 +968,7 @@ html[data-theme="light"] .mobile-menu .m-cta{background:#17151d;border-color:#17
 html[data-theme="light"] .mobile-menu .m-cta:hover{background:#2a2738}
 
 /* ── V3 hero: the work index, printed on paper ── */
-html[data-theme="light"] .hv{--hv-ink:#17151d;--hv-accent:#5b4cdb;--hv-line:rgba(23,21,29,.11);--hv-line2:rgba(23,21,29,.2);background:linear-gradient(180deg,#fbfaf7 0%,#f6f3ed 100%);color:var(--hv-ink)}
+html[data-theme="light"] .hv{--hv-ink:#17151d;--hv-accent:#5b4cdb;--hv-line:rgba(23,21,29,.11);--hv-line2:rgba(23,21,29,.2);background:linear-gradient(180deg,#fbfaf7 0%,#f5f2ec 100%);color:var(--hv-ink)}
 html[data-theme="light"] .hv-bg::before{background:radial-gradient(circle at 50% 50%,rgba(91,76,219,.17) 0%,rgba(91,76,219,.055) 36%,transparent 66%)}
 html[data-theme="light"] .hv-bg::after{background:radial-gradient(circle at 50% 50%,rgba(255,150,110,.17) 0%,rgba(255,150,110,.055) 38%,transparent 68%)}
 html[data-theme="light"] .hv-grain{opacity:.035;mix-blend-mode:multiply}
@@ -1000,7 +1000,11 @@ html[data-theme="light"] .marquee-item img{filter:grayscale(1) brightness(0);opa
 html[data-theme="light"] .marquee-item.center img{filter:none;opacity:1}
 
 /* ── section papers ── */
-html[data-theme="light"] #work,html[data-theme="light"] #landing-pages,html[data-theme="light"] #process,html[data-theme="light"] #techstack,html[data-theme="light"] #faq{background:#f1eee7}
+html[data-theme="light"] .marquee-section{background:#f5f2ec}
+html[data-theme="light"] .marquee-section::before{background:linear-gradient(to right,#f5f2ec 20%,rgba(245,242,236,0) 100%)}
+html[data-theme="light"] .marquee-section::after{background:linear-gradient(to left,#f5f2ec 20%,rgba(245,242,236,0) 100%)}
+html[data-theme="light"] #work{background:linear-gradient(180deg,#f5f2ec 0%,#f1eee7 180px)}
+html[data-theme="light"] #landing-pages,html[data-theme="light"] #process,html[data-theme="light"] #techstack,html[data-theme="light"] #faq{background:#f1eee7}
 html[data-theme="light"] #about,html[data-theme="light"] #services,html[data-theme="light"] #testimonials{background:#fbfaf6}
 html[data-theme="light"] #contact{background:linear-gradient(180deg,#f4f1fa 0%,#f8f5ef 100%)}
 
