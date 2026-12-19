@@ -308,7 +308,7 @@ html[data-theme="light"] .mobile-menu .theme-toggle .tt-label::after{content:"Da
 .socials{display:flex;gap:10px;justify-content:center;margin-top:28px;flex-wrap:wrap}
 .sbtn{color:rgba(var(--ink-rgb),.7);font-size:14px;font-weight:500;padding:10px 20px;border:1px solid var(--border);border-radius:120px;transition:all .2s;display:inline-flex;align-items:center;gap:8px;background:rgba(var(--ink-rgb),.03)}
 .sbtn:hover{color:var(--text);border-color:rgba(var(--ink-rgb),.2);background:rgba(var(--ink-rgb),.06)}
-footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--bg)}
+footer{padding:28px 100px 28px 60px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--bg)}
 .fcopy{font-size:13px;color:var(--muted2)}
 .fcopy span{color:var(--text);font-weight:500}
 .scroll-top{position:fixed;bottom:32px;right:32px;width:44px;height:44px;background:var(--card);border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:97;opacity:0;transform:translateY(16px);transition:all .3s;pointer-events:none;color:var(--muted)}
@@ -438,6 +438,7 @@ footer{padding:28px 60px;border-top:1px solid var(--border);display:flex;justify
 .cv-modal-body::-webkit-scrollbar{width:4px}
 .cv-modal-body::-webkit-scrollbar-track{background:transparent}
 .cv-modal-body::-webkit-scrollbar-thumb{background:rgba(var(--ink-rgb),.1);border-radius:2px}
+@media(max-width:520px){.cv-modal{padding:12px}.cv-modal-header{padding:14px 16px;gap:10px}.cv-modal-title{font-size:14px;min-width:0;line-height:1.25}.cv-modal-title span{display:block;margin-left:0;margin-top:2px;font-size:11.5px}.cv-modal-actions{gap:8px;flex-shrink:0}.cv-dl-btn{padding:8px 13px;font-size:12px;white-space:nowrap;gap:6px}.cv-close-btn{width:34px;height:34px}.cv-modal-body{padding:24px 18px}}
 /* CV Content Styles */
 .cv-name{font-family:'Satoshi',sans-serif;font-size:28px;font-weight:700;color:var(--text);letter-spacing:-.5px;margin-bottom:4px}
 .cv-title-line{font-size:14px;color:var(--accent);font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:16px}
@@ -747,11 +748,10 @@ a.cv-contact:hover{color:var(--text);border-color:rgba(var(--ink-rgb),.2);backgr
    V3: THE WORK INDEX HERO
    Editorial split hero · staggered reveal with delays · live work reel
    ════════════════════════════════════════════════════════ */
-.hv{--hv-ink:#f4f2ec;--hv-accent:#a79bff;--hv-line:rgba(var(--ink-rgb),.09);--hv-line2:rgba(var(--ink-rgb),.17);--hv-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--reel:5400ms;position:relative;min-height:100vh;padding:106px 56px 30px;display:flex;flex-direction:column;background:#050506;color:var(--hv-ink);overflow:hidden;text-align:left;isolation:isolate}
-.hv-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.hv-bg::before{content:'';position:absolute;left:-12%;top:-44%;width:78vw;height:78vw;max-width:1000px;max-height:1000px;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(91,76,219,.26) 0%,rgba(91,76,219,.08) 34%,transparent 66%);animation:hvGlow 1.9s cubic-bezier(.16,1,.3,1) both}
-.hv-bg::after{content:'';position:absolute;right:-14%;bottom:-48%;width:64vw;height:64vw;max-width:860px;max-height:860px;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(255,150,110,.085) 0%,rgba(255,150,110,.028) 38%,transparent 68%)}
-.hv-grain{position:absolute;inset:0;opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:180px 180px}
+.hv{--hv-ink:#f4f2ec;--hv-accent:#a79bff;--hv-dot:#3a3446;--hv-line:rgba(var(--ink-rgb),.09);--hv-line2:rgba(var(--ink-rgb),.17);--hv-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--reel:5400ms;position:relative;min-height:100vh;padding:106px 56px 30px;display:flex;flex-direction:column;background:#050506;color:var(--hv-ink);overflow:hidden;text-align:left;isolation:isolate}
+.hv-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;background-image:radial-gradient(circle,var(--hv-dot) 1.6px,transparent 1.9px);background-size:27.4px 27.4px;background-position:center}
+.hv-bg.is-webgl{background-image:none}
+.hv-dots{position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 80%,transparent 100%)}
 .hv-inner{position:relative;z-index:1;width:100%;max-width:1320px;margin:0 auto;flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:clamp(24px,4vh,44px)}
 .hv-marks{position:absolute;inset:-16px;z-index:0;pointer-events:none;opacity:.5;background-image:linear-gradient(rgba(var(--ink-rgb),.32),rgba(var(--ink-rgb),.32)),linear-gradient(rgba(var(--ink-rgb),.32),rgba(var(--ink-rgb),.32)),linear-gradient(rgba(var(--ink-rgb),.32),rgba(var(--ink-rgb),.32)),linear-gradient(rgba(var(--ink-rgb),.32),rgba(var(--ink-rgb),.32)),linear-gradient(rgba(var(--ink-rgb),.32),rgba(var(--ink-rgb),.32)),linear-gradient(rgba(var(--ink-rgb),.32),rgba(var(--ink-rgb),.32)),linear-gradient(rgba(var(--ink-rgb),.32),rgba(var(--ink-rgb),.32)),linear-gradient(rgba(var(--ink-rgb),.32),rgba(var(--ink-rgb),.32));background-repeat:no-repeat;background-size:11px 1px,1px 11px,11px 1px,1px 11px,11px 1px,1px 11px,11px 1px,1px 11px;background-position:left top,left top,right top,right top,left bottom,left bottom,right bottom,right bottom}
 /* ── top meta ledger ── */
@@ -853,7 +853,6 @@ a.cv-contact:hover{color:var(--text);border-color:rgba(var(--ink-rgb),.2);backgr
 @keyframes hvLineIn{from{transform:translateY(130%)}to{transform:translateY(0)}}
 @keyframes hvRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 @keyframes hvFadeDown{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
-@keyframes hvGlow{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
 @keyframes hvDraw{to{stroke-dashoffset:0}}
 @keyframes hvProg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes hvPulse{0%,100%{box-shadow:0 0 0 3px rgba(126,242,155,.16)}50%{box-shadow:0 0 0 5px rgba(126,242,155,.04)}}
@@ -935,7 +934,7 @@ a.cv-contact:hover{color:var(--text);border-color:rgba(var(--ink-rgb),.2);backgr
 }
 /* ── reduced motion ── */
 @media(prefers-reduced-motion:reduce){
-  .hv-bg::before,.hv-meta,.hv-kicker,.hv-line,.hv-sub,.hv-actions,.hv-work,.hv-row,.hv-foot{animation:none!important;opacity:1!important;transform:none!important}
+  .hv-meta,.hv-kicker,.hv-line,.hv-sub,.hv-actions,.hv-work,.hv-row,.hv-foot{animation:none!important;opacity:1!important;transform:none!important}
   .hv-underline path{animation:none!important;stroke-dashoffset:0!important}
   .hv-dot,.hv-scroll-line i{animation:none!important}
   .hv-row.is-active .hv-row-prog{animation:none!important;transform:scaleX(1);opacity:.45}
@@ -968,10 +967,7 @@ html[data-theme="light"] .mobile-menu .m-cta{background:#17151d;border-color:#17
 html[data-theme="light"] .mobile-menu .m-cta:hover{background:#2a2738}
 
 /* ── V3 hero: the work index, printed on paper ── */
-html[data-theme="light"] .hv{--hv-ink:#17151d;--hv-accent:#5b4cdb;--hv-line:rgba(23,21,29,.11);--hv-line2:rgba(23,21,29,.2);background:linear-gradient(180deg,#fbfaf7 0%,#f5f2ec 100%);color:var(--hv-ink)}
-html[data-theme="light"] .hv-bg::before{background:radial-gradient(circle at 50% 50%,rgba(91,76,219,.17) 0%,rgba(91,76,219,.055) 36%,transparent 66%)}
-html[data-theme="light"] .hv-bg::after{background:radial-gradient(circle at 50% 50%,rgba(255,150,110,.17) 0%,rgba(255,150,110,.055) 38%,transparent 68%)}
-html[data-theme="light"] .hv-grain{opacity:.035;mix-blend-mode:multiply}
+html[data-theme="light"] .hv{--hv-ink:#17151d;--hv-accent:#5b4cdb;--hv-dot:#d3cbbd;--hv-line:rgba(23,21,29,.11);--hv-line2:rgba(23,21,29,.2);background:linear-gradient(180deg,#fbfaf7 0%,#f5f2ec 100%);color:var(--hv-ink)}
 html[data-theme="light"] .hv-meta-mid{color:rgba(23,21,29,.46)}
 html[data-theme="light"] .hv-clock{color:rgba(23,21,29,.9)}
 html[data-theme="light"] .hv-dot{background:#18a058;box-shadow:0 0 0 3px rgba(24,160,88,.16);animation:none}
@@ -1168,7 +1164,7 @@ html[data-theme="light"] .scroll-top:hover{box-shadow:0 14px 28px -12px rgba(23,
 </div>
 
 <section class="hv" id="home" aria-label="Introduction">
-  <div class="hv-bg" aria-hidden="true"><span class="hv-grain"></span></div>
+  <div class="hv-bg" aria-hidden="true"><canvas class="hv-dots" id="hvDots"></canvas></div>
   <div class="hv-inner">
     <span class="hv-marks" aria-hidden="true"></span>
     <div class="hv-meta">
@@ -1178,7 +1174,7 @@ html[data-theme="light"] .scroll-top:hover{box-shadow:0 14px 28px -12px rgba(23,
     </div>
     <div class="hv-body">
       <div class="hv-copy">
-        <p class="hv-kicker"><span class="hv-kicker-n">(01)</span><span class="hv-kicker-line"></span><span>Product Designer<i>/</i> AI Engineer<i>/</i> Framer Expert</span></p>
+        <p class="hv-kicker"><span class="hv-kicker-line"></span><span>Product Designer<i>/</i> AI Engineer<i>/</i> Framer Expert</span></p>
         <h1 class="hv-title">
           <span class="hv-mask"><span class="hv-line" style="--d:.22s">I design, build</span></span>
           <span class="hv-mask"><span class="hv-line" style="--d:.31s">&amp; ship products</span></span>
@@ -1219,7 +1215,7 @@ html[data-theme="light"] .scroll-top:hover{box-shadow:0 14px 28px -12px rgba(23,
       </div>
     </div>
     <div class="hv-foot">
-      <div class="hv-stats"><span><b>05</b> product case studies</span><span><b>02</b> live Framer sites</span><span><b>01</b> AI-built storefront</span></div>
+      <div class="hv-stats"><span><b>5</b> product case studies</span><span><b>2</b> live Framer sites</span><span><b>1</b> live AI storefront</span></div>
       <button type="button" class="hv-scroll" onclick="scrollToSec('work')"><span>Scroll to explore</span><span class="hv-scroll-line" aria-hidden="true"><i></i></span></button>
     </div>
   </div>
@@ -2553,6 +2549,467 @@ function closeVid(){
   },250);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeVid()});
+</script>
+<script>
+// V3 HERO BACKGROUND: dot-matrix field, ported to dependency-free WebGL2 from Dot Grid (reactbits.dev)
+(function(){
+  var canvas=document.getElementById('hvDots');
+  if(!canvas)return;
+  var host=canvas.closest('.hv')||canvas.parentNode;
+  var gl=canvas.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:false});
+  if(!gl)return;
+
+  var VERTEX=`#version 300 es
+precision highp float;
+
+layout(location = 0) in vec2 aCorner;
+layout(location = 1) in vec4 aMotion;
+layout(location = 2) in vec2 aState;
+
+uniform vec2 uResolution;
+uniform float uSize;
+uniform float uSwell;
+uniform float uStretch;
+uniform float uGlow;
+
+out vec2 vLocal;
+out vec2 vPoint;
+out float vLength;
+out float vRadius;
+out float vEnergy;
+
+void main() {
+  float energy = aState.x;
+  float radius = 0.5 * uSize * aState.y * (1.0 + uSwell * energy);
+  float speed = length(aMotion.zw);
+  float angle = speed > 0.001 ? atan(aMotion.w, aMotion.z) : 0.0;
+  float axis = floor(angle / 1.5707963 + 0.5) * 1.5707963;
+  angle = axis + (angle - axis) * smoothstep(8.0, 70.0, speed);
+  vec2 dir = vec2(cos(angle), sin(angle));
+  float halfLength = min(uSize * 2.0, speed * uStretch * 0.02);
+  float pad = radius * (1.0 + uGlow * energy * 2.5) + 2.0;
+  vec2 local = aCorner * vec2(halfLength + pad, pad);
+  vec2 point = aMotion.xy + dir * local.x + vec2(-dir.y, dir.x) * local.y;
+  vLocal = local;
+  vPoint = point;
+  vLength = halfLength;
+  vRadius = radius;
+  vEnergy = energy;
+  vec2 clip = point / uResolution * 2.0 - 1.0;
+  gl_Position = vec4(clip.x, -clip.y, 0.0, 1.0);
+}
+`;
+
+  var FRAGMENT=`#version 300 es
+precision highp float;
+
+in vec2 vLocal;
+in vec2 vPoint;
+in float vLength;
+in float vRadius;
+in float vEnergy;
+
+uniform vec2 uResolution;
+uniform vec3 uBase;
+uniform vec3 uActive;
+uniform float uGlow;
+uniform float uOpacity;
+uniform float uFade;
+uniform int uShape;
+
+out vec4 outColor;
+
+float smootherstep01(float t) {
+  t = clamp(t, 0.0, 1.0);
+  return t * t * t * (t * (t * 6.0 - 15.0) + 10.0);
+}
+
+void main() {
+  float d;
+  if (uShape == 1) {
+    float corner = vRadius * 0.3;
+    vec2 q = abs(vLocal) - vec2(vLength + vRadius, vRadius) + corner;
+    d = length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - corner;
+  } else {
+    d = length(vec2(max(abs(vLocal.x) - vLength, 0.0), vLocal.y)) - vRadius;
+  }
+  float aa = max(fwidth(d), 0.0001);
+  float body = clamp(0.5 - d / aa, 0.0, 1.0);
+  float halo = uGlow * vEnergy * 0.5 * exp(-max(d, 0.0) / max(vRadius * 1.3, 0.6));
+  float alpha = body + (1.0 - body) * halo;
+  vec3 color = mix(uBase, uActive, clamp(vEnergy * 1.2, 0.0, 1.0));
+  float fade = 1.0;
+  if (uFade > 0.0) {
+    vec2 edge = min(vPoint, uResolution - vPoint) / (uFade * 0.4 * min(uResolution.x, uResolution.y));
+    fade = smootherstep01(edge.x) * smootherstep01(edge.y);
+  }
+  alpha *= uOpacity * fade;
+  outColor = vec4(color * alpha, alpha);
+}
+`;
+
+  // Tunables. Dots sit on a cell = dotSize + gap.
+  var S={dotSize:3.4,gap:24,proximity:160,strength:1,bounce:0.6,tension:0.4,returnDuration:0.8,shockRadius:320,shockStrength:5,swell:0.75,stretch:0.5,glow:0.45,opacity:1,fade:0,intro:true,ambient:0.24};
+  var reduced=false;
+  try{reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+
+  function compile(type,source){
+    var shader=gl.createShader(type);
+    gl.shaderSource(shader,source);gl.compileShader(shader);
+    if(!gl.getShaderParameter(shader,gl.COMPILE_STATUS)){gl.deleteShader(shader);return null}
+    return shader;
+  }
+  var vs=compile(gl.VERTEX_SHADER,VERTEX),fs=compile(gl.FRAGMENT_SHADER,FRAGMENT);
+  if(!vs||!fs)return;
+  var program=gl.createProgram();
+  gl.attachShader(program,vs);gl.attachShader(program,fs);gl.linkProgram(program);
+  if(!gl.getProgramParameter(program,gl.LINK_STATUS))return;
+
+  var U={};
+  ['uResolution','uSize','uSwell','uStretch','uGlow','uBase','uActive','uOpacity','uFade','uShape'].forEach(function(n){U[n]=gl.getUniformLocation(program,n)});
+
+  var vao=gl.createVertexArray();
+  gl.bindVertexArray(vao);
+  var cornerBuffer=gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER,cornerBuffer);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+  var instanceBuffer=gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER,instanceBuffer);
+  gl.enableVertexAttribArray(1);
+  gl.vertexAttribPointer(1,4,gl.FLOAT,false,24,0);
+  gl.vertexAttribDivisor(1,1);
+  gl.enableVertexAttribArray(2);
+  gl.vertexAttribPointer(2,2,gl.FLOAT,false,24,16);
+  gl.vertexAttribDivisor(2,1);
+  gl.bindVertexArray(null);
+  if(canvas.parentNode)canvas.parentNode.classList.add('is-webgl');
+
+  var palette={base:[0.27,0.24,0.33],active:[0.65,0.6,1]};
+  function toRgb(color){
+    var match=/^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(String(color||'').trim());
+    if(!match)return[1,1,1];
+    var hex=match[1].length===3?match[1].replace(/./g,function(d){return d+d}):match[1];
+    return [0,2,4].map(function(i){return parseInt(hex.slice(i,i+2),16)/255});
+  }
+  function syncPalette(){
+    var cs=getComputedStyle(host);
+    palette.base=toRgb(cs.getPropertyValue('--hv-dot').trim()||'#443d54');
+    palette.active=toRgb(cs.getPropertyValue('--hv-accent').trim()||'#a79bff');
+  }
+  syncPalette();
+
+  var mouseOn=!reduced;
+  var view={width:0,height:0,left:0,top:0,ratio:1};
+  var grid={count:0,cols:1,rows:1,cell:1,centerX:0,centerY:0,reach:1};
+  var rest=new Float32Array(0),offset=new Float32Array(0),velocity=new Float32Array(0),force=new Float32Array(0),next=new Float32Array(0),wave=new Float32Array(0),energy=new Float32Array(0),instances=new Float32Array(0);
+  var pointer={x:0,y:0,vx:0,vy:0,time:0,inside:false,presence:0};
+  var shocks=[];
+  var introStart=S.intro&&!reduced?-1:null;
+  var visible=true,raf=0,last=0;
+
+  var smootherstep=function(t){
+    var x=Math.min(1,Math.max(0,t));
+    return x*x*x*(x*(x*6-15)+10);
+  };
+  var backOut=function(t){
+    var s=1.9,x=t-1;
+    return 1+x*x*((s+1)*x+s);
+  };
+
+  function rebuild(){
+    var size=S.dotSize,spacing=S.gap;
+    var cell=Math.max(2,size+spacing);
+    var cols=Math.max(1,Math.floor((view.width+spacing)/cell));
+    var rows=Math.max(1,Math.floor((view.height+spacing)/cell));
+    var startX=(view.width-(cols*cell-spacing))/2+size/2;
+    var startY=(view.height-(rows*cell-spacing))/2+size/2;
+    var count=cols*rows;
+    rest=new Float32Array(count*2);
+    offset=new Float32Array(count*2);
+    velocity=new Float32Array(count*2);
+    force=new Float32Array(count*2);
+    next=new Float32Array(count*2);
+    wave=new Float32Array(count*4);
+    energy=new Float32Array(count);
+    instances=new Float32Array(count*6);
+    for(var row=0;row<rows;row++){
+      for(var col=0;col<cols;col++){
+        var index=(row*cols+col)*2;
+        rest[index]=startX+col*cell;
+        rest[index+1]=startY+row*cell;
+      }
+    }
+    grid.count=count;grid.cols=cols;grid.rows=rows;grid.cell=cell;
+    grid.centerX=view.width/2;grid.centerY=view.height/2;
+    grid.reach=Math.hypot(view.width,view.height)/2;
+    gl.bindBuffer(gl.ARRAY_BUFFER,instanceBuffer);
+    gl.bufferData(gl.ARRAY_BUFFER,instances.byteLength,gl.DYNAMIC_DRAW);
+  }
+
+  function resize(){
+    var rect=canvas.getBoundingClientRect();
+    var ratio=Math.min(window.devicePixelRatio||1,2);
+    var width=Math.max(1,Math.round(rect.width));
+    var height=Math.max(1,Math.round(rect.height));
+    view.width=width;view.height=height;view.left=rect.left;view.top=rect.top;view.ratio=ratio;
+    canvas.width=Math.round(width*ratio);
+    canvas.height=Math.round(height*ratio);
+    rebuild();
+    render(performance.now());
+  }
+
+  function step(dt,now){
+    var motion=reduced?0:1;
+    var zeta=1-0.85*Math.min(1,Math.max(0,S.bounce));
+    var omega=4/(zeta*Math.max(0.2,S.returnDuration));
+    var stiffness=omega*omega;
+    var damping=2*zeta*omega;
+    var radius=Math.max(1,S.proximity);
+    var speed=Math.hypot(pointer.vx,pointer.vy);
+    var drive=mouseOn&&pointer.inside?6500*Math.tanh(speed/900)*S.strength*motion:0;
+    var dirX=speed>0.001?pointer.vx/speed:0;
+    var dirY=speed>0.001?pointer.vy/speed:0;
+    var width=grid.cell*1.4;
+    var travel=650;
+    var active=shocks.map(function(shock){
+      var front=((now-shock.start)/1000)*travel;
+      var power=smootherstep(1-front/Math.max(1,S.shockRadius));
+      return {x:shock.x,y:shock.y,start:shock.start,front:front,amplitude:power*S.shockStrength*grid.cell*0.24*motion};
+    });
+    var coupling=Math.pow(Math.max(0,S.tension)*900,2)/(grid.cell*grid.cell);
+    var viscosity=Math.sqrt(coupling)*0.06;
+    var limit=Math.sqrt(stiffness+8*coupling)+damping+8*viscosity;
+    var steps=Math.min(24,Math.max(1,Math.ceil(dt/Math.min(1/120,1.2/limit))));
+    var h=dt/steps;
+    var i,index,rx,ry,ax,ay,ex,ey,distance;
+    for(i=0;i<grid.count;i++){
+      index=i*2;rx=rest[index];ry=rest[index+1];ax=0;ay=0;
+      if(drive>0){
+        ex=rx+offset[index]-pointer.x;ey=ry+offset[index+1]-pointer.y;
+        distance=Math.hypot(ex,ey);
+        if(distance<radius){
+          var weight=smootherstep(1-distance/radius)*drive;
+          var nx=distance>0.001?ex/distance:0;
+          var ny=distance>0.001?ey/distance:0;
+          ax+=weight*(dirX+nx*0.6);
+          ay+=weight*(dirY+ny*0.6);
+        }
+      }
+      var wx=0,wy=0,wvx=0,wvy=0;
+      for(var k=0;k<active.length;k++){
+        var shock=active[k];
+        if(shock.amplitude<=0)continue;
+        ex=rx-shock.x;ey=ry-shock.y;
+        distance=Math.hypot(ex,ey);
+        var u=(distance-shock.front)/width;
+        if(Math.abs(u)<3&&distance>0.001){
+          var snx=ex/distance,sny=ey/distance;
+          var profile=Math.exp(-u*u);
+          var push=shock.amplitude*profile;
+          var rate=((shock.amplitude*2*u*profile)/width)*travel;
+          wx+=snx*push;wy+=sny*push;
+          wvx+=snx*rate;wvy+=sny*rate;
+          ax+=snx*push*stiffness*0.35;
+          ay+=sny*push*stiffness*0.35;
+        }
+      }
+      force[index]=ax;force[index+1]=ay;
+      var target=i*4;
+      wave[target]=wx;wave[target+1]=wy;wave[target+2]=wvx;wave[target+3]=wvy;
+    }
+    var cols=grid.cols,rows=grid.rows,stride=cols*2;
+    for(var n=0;n<steps;n++){
+      for(var row=0;row<rows;row++){
+        for(var col=0;col<cols;col++){
+          index=(row*cols+col)*2;
+          ax=force[index]-stiffness*offset[index]-damping*velocity[index];
+          ay=force[index+1]-stiffness*offset[index+1]-damping*velocity[index+1];
+          if(coupling>0){
+            var lx=-4*offset[index],ly=-4*offset[index+1];
+            var mx=-4*velocity[index],my=-4*velocity[index+1];
+            if(col>0){lx+=offset[index-2];ly+=offset[index-1];mx+=velocity[index-2];my+=velocity[index-1]}
+            if(col<cols-1){lx+=offset[index+2];ly+=offset[index+3];mx+=velocity[index+2];my+=velocity[index+3]}
+            if(row>0){lx+=offset[index-stride];ly+=offset[index-stride+1];mx+=velocity[index-stride];my+=velocity[index-stride+1]}
+            if(row<rows-1){lx+=offset[index+stride];ly+=offset[index+stride+1];mx+=velocity[index+stride];my+=velocity[index+stride+1]}
+            ax+=coupling*lx+viscosity*mx;
+            ay+=coupling*ly+viscosity*my;
+          }
+          next[index]=velocity[index]+ax*h;
+          next[index+1]=velocity[index+1]+ay*h;
+        }
+      }
+      for(i=0;i<offset.length;i++){velocity[i]=next[i];offset[i]+=velocity[i]*h}
+    }
+    for(i=0;i<grid.count;i++){
+      index=i*2;target=i*4;
+      energy[i]=Math.min(1,(Math.hypot(velocity[index]+wave[target+2],velocity[index+1]+wave[target+3])/380)*0.85+(Math.hypot(offset[index]+wave[target],offset[index+1]+wave[target+1])/(grid.cell*2.2))*0.35);
+    }
+    for(i=shocks.length-1;i>=0;i--){if(active[i].front>S.shockRadius+width*3)shocks.splice(i,1)}
+    var decay=1-Math.exp(-dt/0.08);
+    pointer.vx-=pointer.vx*decay;pointer.vy-=pointer.vy*decay;
+    var presenceTarget=mouseOn&&pointer.inside?1:0;
+    pointer.presence+=(presenceTarget-pointer.presence)*(1-Math.exp(-dt/0.2));
+  }
+
+  function render(now){
+    var radius=Math.max(1,S.proximity);
+    var introAge=introStart===null?Infinity:introStart<0?0:(now-introStart)/1000;
+    var introFront=introAge*grid.reach*1.25;
+    var introBand=grid.cell*4;
+    var ambientOn=!reduced&&S.ambient>0;
+    for(var i=0;i<grid.count;i++){
+      var index=i*2,source=i*4;
+      var x=rest[index]+offset[index]+wave[source];
+      var y=rest[index+1]+offset[index+1]+wave[source+1];
+      var glowing=energy[i];
+      if(ambientOn){
+        // slow diagonal shimmer sweeping across the matrix
+        var phase=(rest[index]*0.0065+rest[index+1]*0.0095)-now*0.00075;
+        var band=Math.sin(phase);band*=band;band*=band;
+        var ambientGlow=band*S.ambient;
+        if(ambientGlow>glowing)glowing=ambientGlow;
+      }
+      if(mouseOn&&pointer.presence>0.001){
+        var pdist=Math.hypot(x-pointer.x,y-pointer.y);
+        if(pdist<radius){var pglow=smootherstep(1-pdist/radius)*0.4*pointer.presence;if(pglow>glowing)glowing=pglow}
+      }
+      var scale=1;
+      if(introStart!==null){
+        var cdist=Math.hypot(rest[index]-grid.centerX,rest[index+1]-grid.centerY);
+        var appear=Math.min(1,Math.max(0,(introFront-cdist)/introBand));
+        scale=appear>=1?1:Math.max(0,backOut(appear));
+        var iglow=Math.sin(appear*Math.PI)*0.6;
+        if(iglow>glowing)glowing=iglow;
+      }
+      var target=i*6;
+      instances[target]=x;
+      instances[target+1]=y;
+      instances[target+2]=velocity[index]+wave[source+2];
+      instances[target+3]=velocity[index+1]+wave[source+3];
+      instances[target+4]=glowing;
+      instances[target+5]=scale;
+    }
+    gl.viewport(0,0,canvas.width,canvas.height);
+    gl.clearColor(0,0,0,0);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+    gl.useProgram(program);
+    gl.uniform2f(U.uResolution,view.width,view.height);
+    gl.uniform1f(U.uSize,Math.max(0.5,S.dotSize));
+    gl.uniform1f(U.uSwell,reduced?0:Math.max(0,S.swell));
+    gl.uniform1f(U.uStretch,reduced?0:Math.max(0,S.stretch));
+    gl.uniform1f(U.uGlow,Math.max(0,S.glow));
+    gl.uniform3f(U.uBase,palette.base[0],palette.base[1],palette.base[2]);
+    gl.uniform3f(U.uActive,palette.active[0],palette.active[1],palette.active[2]);
+    gl.uniform1f(U.uOpacity,Math.min(1,Math.max(0,S.opacity)));
+    gl.uniform1f(U.uFade,Math.min(1,Math.max(0,S.fade)));
+    gl.uniform1i(U.uShape,0);
+    gl.bindVertexArray(vao);
+    gl.bindBuffer(gl.ARRAY_BUFFER,instanceBuffer);
+    gl.bufferSubData(gl.ARRAY_BUFFER,0,instances);
+    gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,grid.count);
+    gl.bindVertexArray(null);
+  }
+
+  function settled(now){
+    if(ambientOn())return false;
+    if(shocks.length)return false;
+    if(introStart!==null){
+      if(introStart<0||(now-introStart)/1000<1.6)return false;
+      introStart=null;
+    }
+    if(Math.abs(pointer.vx)+Math.abs(pointer.vy)>1)return false;
+    var presenceTarget=mouseOn&&pointer.inside?1:0;
+    if(Math.abs(presenceTarget-pointer.presence)>0.002)return false;
+    for(var i=0;i<offset.length;i++){if(Math.abs(offset[i])>0.02||Math.abs(velocity[i])>0.5)return false}
+    return true;
+  }
+  function ambientOn(){return !reduced&&S.ambient>0}
+
+  function frame(now){
+    raf=0;
+    if(!visible)return;
+    if(introStart!==null&&introStart<0)introStart=now;
+    var dt=Math.min(0.05,(now-last)/1000||0);
+    last=now;
+    step(dt,now);
+    render(now);
+    if(!settled(now))raf=requestAnimationFrame(frame);
+  }
+
+  function wake(){
+    if(raf||!visible||document.hidden)return;
+    last=performance.now();
+    raf=requestAnimationFrame(frame);
+  }
+
+  function locate(event){
+    var rect=canvas.getBoundingClientRect();
+    view.left=rect.left;view.top=rect.top;
+    return [event.clientX-rect.left,event.clientY-rect.top];
+  }
+
+  function onMove(event){
+    if(!mouseOn)return;
+    var pos=locate(event);
+    var x=pos[0],y=pos[1];
+    var inside=x>=0&&y>=0&&x<=view.width&&y<=view.height;
+    var time=event.timeStamp||performance.now();
+    if(inside&&pointer.inside&&pointer.time){
+      var elapsed=Math.max(4,time-pointer.time)/1000;
+      var vx=(x-pointer.x)/elapsed,vy=(y-pointer.y)/elapsed;
+      pointer.vx+=(vx-pointer.vx)*0.6;
+      pointer.vy+=(vy-pointer.vy)*0.6;
+    }else{
+      pointer.vx=0;pointer.vy=0;
+    }
+    pointer.x=x;pointer.y=y;pointer.time=time;
+    if(inside!==pointer.inside||inside){
+      pointer.inside=inside;
+      wake();
+    }
+  }
+  function onLeave(){pointer.inside=false;pointer.time=0;wake()}
+  function onOut(event){if(!event.relatedTarget)onLeave()}
+  function onDown(event){
+    if(!S.clickShock||reduced)return;
+    var pos=locate(event);
+    var x=pos[0],y=pos[1];
+    if(x<0||y<0||x>view.width||y>view.height)return;
+    shocks.push({x:x,y:y,start:performance.now()});
+    if(shocks.length>6)shocks.shift();
+    wake();
+  }
+
+  window.addEventListener('pointermove',onMove,{passive:true});
+  window.addEventListener('pointerdown',onDown,{passive:true});
+  window.addEventListener('pointerout',onOut);
+  window.addEventListener('blur',onLeave);
+  window.addEventListener('themevisual',function(){
+    syncPalette();
+    if(!raf&&visible)render(performance.now());
+    wake();
+  });
+  document.addEventListener('visibilitychange',function(){
+    if(document.hidden){if(raf){cancelAnimationFrame(raf);raf=0}}
+    else wake();
+  });
+
+  if('ResizeObserver' in window){new ResizeObserver(function(){resize();wake()}).observe(canvas)}
+  else{window.addEventListener('resize',function(){resize();wake()})}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(entries){
+      visible=entries[0].isIntersecting;
+      if(visible)wake();
+    }).observe(canvas);
+  }
+
+  resize();
+  wake();
+})();
 </script>
 <script>
 // ── V3 HERO · work reel (auto-advances on a delay, pins on hover/focus) + Lagos clock ──
